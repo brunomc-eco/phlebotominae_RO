@@ -1,3 +1,9 @@
+# Original data files
+data/
+
+# Model output files
+output/
+
 # History files
 .Rhistory
 .Rapp.history
@@ -5,6 +11,9 @@
 # Session Data files
 .RData
 .RDataTmp
+
+# RStudio project files
+*.Rproj
 
 # User-specific files
 .Ruserdata
@@ -47,3 +56,4 @@ po/*~
 
 # RStudio Connect folder
 rsconnect/
+.positai
